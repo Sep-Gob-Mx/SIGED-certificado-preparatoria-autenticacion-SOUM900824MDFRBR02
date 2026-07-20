@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-SOUM900824MDFRBR02
+SOUM900824MDFRBR02
